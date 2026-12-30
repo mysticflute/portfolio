@@ -44,64 +44,64 @@ tracks:
   #   mp3: https://res.cloudinary.com/deiecdwbk/video/private/br_192k:constant/v1789688216/osmljygl1cijsqkref4f.mp3
 
   # Display name for the track.
-  - name: "Blue River Road (Independent)"
-    # The urls to embed, externally stream or buy the track.
-    aac: https://res.cloudinary.com/deiecdwbk/video/private/br_192k:constant/v1728596806/nllm9byhtczirspi3fby.aac
-    mp3: https://res.cloudinary.com/deiecdwbk/video/private/br_192k:constant/v1728596806/nllm9byhtczirspi3fby.mp3
-
-  # Display name for the track.
-  - name: "New Pulse (Independent)"
-    # The urls to embed, externally stream or buy the track.
-    aac: https://res.cloudinary.com/deiecdwbk/video/private/br_192k:constant/v1789691225/ohjhznn6oqrrfpuhla0k.aac
-    mp3: https://res.cloudinary.com/deiecdwbk/video/private/br_192k:constant/v1789691225/ohjhznn6oqrrfpuhla0k.mp3
-
-  # Display name for the track.
-  - name: "Vagrant Soul (Independent)"
+  - name: "Vagrant Soul (Electronic, Sound Design)"
     # The urls to embed, externally stream or buy the track.
     aac: https://res.cloudinary.com/deiecdwbk/video/private/br_192k:constant/v1789690933/ngu8zmhxdj7w2et187cj.aac
     mp3: https://res.cloudinary.com/deiecdwbk/video/private/br_192k:constant/v1789690933/ngu8zmhxdj7w2et187cj.mp3
 
   # Display name for the track.
-  - name: "Ascension (Independent)"
+  - name: "Blue River Road (Ambient)"
     # The urls to embed, externally stream or buy the track.
-    aac: https://res.cloudinary.com/deiecdwbk/video/private/br_192k:constant/v1789690487/j7x2lrhcsrtjdcc9hzcw.aac
-    mp3: https://res.cloudinary.com/deiecdwbk/video/private/br_192k:constant/v1789690487/j7x2lrhcsrtjdcc9hzcw.mp3
+    aac: https://res.cloudinary.com/deiecdwbk/video/private/br_192k:constant/v1728596806/nllm9byhtczirspi3fby.aac
+    mp3: https://res.cloudinary.com/deiecdwbk/video/private/br_192k:constant/v1728596806/nllm9byhtczirspi3fby.mp3
 
   # Display name for the track.
-  - name: "Fireflies (Game)"
-    # The urls to embed, externally stream or buy the track.
-    aac: https://res.cloudinary.com/deiecdwbk/video/private/br_192k:constant/v1728595781/vbjwnmuuswd03a3fhvks.aac
-    mp3: https://res.cloudinary.com/deiecdwbk/video/private/br_192k:constant/v1728595781/vbjwnmuuswd03a3fhvks.mp3
-
-  # Display name for the track.
-  - name: "The Forest Whispers (Game)"
+  - name: "The Forest Whispers (Instrumental, Orchestral)"
     # The urls to embed, externally stream or buy the track.
     aac: https://res.cloudinary.com/deiecdwbk/video/private/br_192k:constant/v1728596694/vj2szgrhzbtbvrukys1x.aac
     mp3: https://res.cloudinary.com/deiecdwbk/video/private/br_192k:constant/v1728596694/vj2szgrhzbtbvrukys1x.mp3
 
   # Display name for the track.
-  - name: "Journey Through the Plains (Game)"
+  - name: "New Pulse (Electronic, Orchestral)"
+    # The urls to embed, externally stream or buy the track.
+    aac: https://res.cloudinary.com/deiecdwbk/video/private/br_192k:constant/v1789691225/ohjhznn6oqrrfpuhla0k.aac
+    mp3: https://res.cloudinary.com/deiecdwbk/video/private/br_192k:constant/v1789691225/ohjhznn6oqrrfpuhla0k.mp3
+
+  # Display name for the track.
+  - name: "Ascension (Electronic, Ambient, Sound Design)"
+    # The urls to embed, externally stream or buy the track.
+    aac: https://res.cloudinary.com/deiecdwbk/video/private/br_192k:constant/v1789690487/j7x2lrhcsrtjdcc9hzcw.aac
+    mp3: https://res.cloudinary.com/deiecdwbk/video/private/br_192k:constant/v1789690487/j7x2lrhcsrtjdcc9hzcw.mp3
+
+  # Display name for the track.
+  - name: "Fireflies (Ambient)"
+    # The urls to embed, externally stream or buy the track.
+    aac: https://res.cloudinary.com/deiecdwbk/video/private/br_192k:constant/v1728595781/vbjwnmuuswd03a3fhvks.aac
+    mp3: https://res.cloudinary.com/deiecdwbk/video/private/br_192k:constant/v1728595781/vbjwnmuuswd03a3fhvks.mp3
+
+  # Display name for the track.
+  - name: "Journey Through the Plains (Instrumental)"
     # The urls to embed, externally stream or buy the track.
     aac: https://res.cloudinary.com/deiecdwbk/video/private/br_192k:constant/v1728596692/zl31kiokawvm0t4kmboe.aac
     mp3: https://res.cloudinary.com/deiecdwbk/video/private/br_192k:constant/v1728596692/zl31kiokawvm0t4kmboe.mp3
 
   # Display name for the track.
-  - name: "Overworld (Game)"
-    # The urls to embed, externally stream or buy the track.
-    aac: https://res.cloudinary.com/deiecdwbk/video/private/br_192k:constant/v1728596360/ojh2zkpswwkcxrlbc9g5.aac
-    mp3: https://res.cloudinary.com/deiecdwbk/video/private/br_192k:constant/v1728596360/ojh2zkpswwkcxrlbc9g5.mp3
+  # - name: "Overworld (Instrumental, Orchestral)"
+  #   # The urls to embed, externally stream or buy the track.
+  #   aac: https://res.cloudinary.com/deiecdwbk/video/private/br_192k:constant/v1728596360/ojh2zkpswwkcxrlbc9g5.aac
+  #   mp3: https://res.cloudinary.com/deiecdwbk/video/private/br_192k:constant/v1728596360/ojh2zkpswwkcxrlbc9g5.mp3
 
-    # Display name for the track.
-  - name: "Silent Awakening (Game)"
+  # Display name for the track.
+  - name: "Silent Awakening (Instrumental)"
     # The urls to embed, externally stream or buy the track.
     aac: https://res.cloudinary.com/deiecdwbk/video/private/br_192k:constant/v1728595849/vne7g0q6thjvmwxsw3ow.aac
     mp3: https://res.cloudinary.com/deiecdwbk/video/private/br_192k:constant/v1728595849/vne7g0q6thjvmwxsw3ow.mp3
 
   # Display name for the track.
-  - name: "Princess Aiysha (Game)"
-    # The urls to embed, externally stream or buy the track.
-    aac: https://res.cloudinary.com/deiecdwbk/video/private/br_192k:constant/v1728596847/wzacz7jsudepjtkcjgdk.aac
-    mp3: https://res.cloudinary.com/deiecdwbk/video/private/br_192k:constant/v1728596847/wzacz7jsudepjtkcjgdk.mp3
+  # - name: "Princess Aiysha (Orchestral)"
+  #   # The urls to embed, externally stream or buy the track.
+  #   aac: https://res.cloudinary.com/deiecdwbk/video/private/br_192k:constant/v1728596847/wzacz7jsudepjtkcjgdk.aac
+  #   mp3: https://res.cloudinary.com/deiecdwbk/video/private/br_192k:constant/v1728596847/wzacz7jsudepjtkcjgdk.mp3
 
 # Project's accent color, in css hex format (optional).
 color: "#ffab91"
