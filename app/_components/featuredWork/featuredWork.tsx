@@ -1,7 +1,7 @@
 import Featured from '@/components/featured/featured';
 
 const featured = [
-  'Unannounced Game (2026)',
+  'Unannounced Game (TBD)',
   'Seasons Turning (2027)',
   'Recidivia',
   'Vulgaria',
